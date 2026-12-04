@@ -24,13 +24,13 @@ Bio/Links
 
 | | Event | Repo |
 |---|---|---|
+| ![create](https://img.shields.io/badge/create-58a6ff?style=flat-square) | 🌿 Created branch [`release/0.3.2`](https://github.com/the-homestead/TimberStat/tree/release%2F0.3.2) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `kanban/t_4d804aea-scan-history` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `release/0.3.2` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted tag `v0.3.2` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
 | ![comment](https://img.shields.io/badge/comment-79c0ff?style=flat-square) | 🗣️ Commented on PR [#42](https://github.com/PalworldModding/Docs/pull/42) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
 | ![PR](https://img.shields.io/badge/PR-a371f7?style=flat-square) | 🔀 Merged PR [#42](https://github.com/PalworldModding/Docs/pull/42) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
 | ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_8134601e` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`39bc0f9`](https://github.com/the-homestead/TimberStat/commit/39bc0f928070ebdcb8fb8a847ad989d782f6d0f4)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![comment](https://img.shields.io/badge/comment-79c0ff?style=flat-square) | 🗣️ Commented on issue [#41](https://github.com/PalworldModding/Docs/issues/41) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`bd6ad89`](https://github.com/the-homestead/TimberStat/commit/bd6ad89da122a705efc159f8760597e4ca7ed6a3)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`a71d852`](https://github.com/the-homestead/TimberStat/commit/a71d8526c1c2963b87359960a6b2f06bb57be085)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
 
 ---
 
@@ -40,4 +40,4 @@ Bio/Links
 
 ---
 
-Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Friday%2C_December_4th_2026%2C_12%3A27%3A44-58a6ff?style=flat-square)</b>
+Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Friday%2C_December_4th_2026%2C_5%3A51%3A10-58a6ff?style=flat-square)</b>
