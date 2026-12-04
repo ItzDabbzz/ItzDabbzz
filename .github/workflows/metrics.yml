@@ -99,7 +99,7 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 4
           plugin_traffic: yes
-          plugin_wakatime: yes
+          plugin_wakatime: no
           plugin_wakatime_days: 365
           plugin_wakatime_limit: 5
           plugin_wakatime_repositories_visibility: all
