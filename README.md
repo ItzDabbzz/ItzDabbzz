@@ -24,13 +24,13 @@ Bio/Links
 
 | | Event | Repo |
 |---|---|---|
-| ![create](https://img.shields.io/badge/create-58a6ff?style=flat-square) | 🌿 Created branch [`release/0.3.2`](https://github.com/the-homestead/TimberStat/tree/release%2F0.3.2) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `kanban/t_4d804aea-scan-history` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `release/0.3.2` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_a024d0a4` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`master`](https://github.com/PalworldModding/Docs/tree/master) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** ([`5eaf4a6`](https://github.com/PalworldModding/Docs/commit/5eaf4a6f4e1e7aed458546bd5efc3204d6e04a86)) | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
 | ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted tag `v0.3.2` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![comment](https://img.shields.io/badge/comment-79c0ff?style=flat-square) | 🗣️ Commented on PR [#42](https://github.com/PalworldModding/Docs/pull/42) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
-| ![PR](https://img.shields.io/badge/PR-a371f7?style=flat-square) | 🔀 Merged PR [#42](https://github.com/PalworldModding/Docs/pull/42) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_8134601e` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_58c3acee` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_518d232c` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`release/0.3.2`](https://github.com/the-homestead/TimberStat/tree/release%2F0.3.2) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`39bc0f9`](https://github.com/the-homestead/TimberStat/commit/39bc0f928070ebdcb8fb8a847ad989d782f6d0f4)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![create](https://img.shields.io/badge/create-58a6ff?style=flat-square) | 🌿 Created branch [`release/0.3.2`](https://github.com/the-homestead/TimberStat/tree/release%2F0.3.2) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
 
 ---
 
@@ -40,4 +40,4 @@ Bio/Links
 
 ---
 
-Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Friday%2C_December_4th_2026%2C_5%3A52%3A54-58a6ff?style=flat-square)</b>
+Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Saturday%2C_December_5th_2026%2C_6%3A50%3A09-58a6ff?style=flat-square)</b>
