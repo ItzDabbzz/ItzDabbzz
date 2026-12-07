@@ -24,13 +24,13 @@ Bio/Links
 
 | | Event | Repo |
 |---|---|---|
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`5809dad`](https://github.com/the-homestead/TimberStat/commit/5809dadccf0894c73bc99dd396548216c56181de)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`38f4511`](https://github.com/the-homestead/TimberStat/commit/38f451198c5c4c09950634446e5d2136acf8671a)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/the-homestead/TimberStat/tree/main) in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** ([`fdb896d`](https://github.com/the-homestead/TimberStat/commit/fdb896d161dad636704787181e88783e10a79f2d)) | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_a024d0a4` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`master`](https://github.com/PalworldModding/Docs/tree/master) in **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** ([`5eaf4a6`](https://github.com/PalworldModding/Docs/commit/5eaf4a6f4e1e7aed458546bd5efc3204d6e04a86)) | **[PalworldModding/Docs](https://github.com/PalworldModding/Docs)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted tag `v0.3.2` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
-| ![delete](https://img.shields.io/badge/delete-f85149?style=flat-square) | 🗑️ Deleted branch `wt/t_58c3acee` in **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** | **[the-homestead/TimberStat](https://github.com/the-homestead/TimberStat)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[folke/trouble.nvim](https://github.com/folke/trouble.nvim)** | **[folke/trouble.nvim](https://github.com/folke/trouble.nvim)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)** | **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[love2d/love](https://github.com/love2d/love)** | **[love2d/love](https://github.com/love2d/love)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[mason-org/mason.nvim](https://github.com/mason-org/mason.nvim)** | **[mason-org/mason.nvim](https://github.com/mason-org/mason.nvim)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)** | **[nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[neovim/neovim](https://github.com/neovim/neovim)** | **[neovim/neovim](https://github.com/neovim/neovim)** |
+| ![push](https://img.shields.io/badge/push-4c9be8?style=flat-square) | ⬆️ Pushed to [`main`](https://github.com/ItzDabbzz/ItzDabbzz/tree/main) in **[ItzDabbzz/ItzDabbzz](https://github.com/ItzDabbzz/ItzDabbzz)** ([`387ba95`](https://github.com/ItzDabbzz/ItzDabbzz/commit/387ba95d7b2dc7ee74cad82dff8200b42aaf87e9)) | **[ItzDabbzz/ItzDabbzz](https://github.com/ItzDabbzz/ItzDabbzz)** |
 
 ---
 
@@ -40,4 +40,4 @@ Bio/Links
 
 ---
 
-Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Sunday%2C_December_6th_2026%2C_6%3A37%3A41-58a6ff?style=flat-square)</b>
+Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Monday%2C_December_7th_2026%2C_7%3A07%3A14-58a6ff?style=flat-square)</b>
