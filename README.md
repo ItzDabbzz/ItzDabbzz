@@ -24,13 +24,13 @@ Bio/Links
 
 | | Event | Repo |
 |---|---|---|
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[evolent-labs/evolent_studio](https://github.com/evolent-labs/evolent_studio)** | **[evolent-labs/evolent_studio](https://github.com/evolent-labs/evolent_studio)** |
+| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[Mrs-BzZz/food_coords](https://github.com/Mrs-BzZz/food_coords)** | **[Mrs-BzZz/food_coords](https://github.com/Mrs-BzZz/food_coords)** |
 | ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[Samuels-Development/sd-trapphone](https://github.com/Samuels-Development/sd-trapphone)** | **[Samuels-Development/sd-trapphone](https://github.com/Samuels-Development/sd-trapphone)** |
 | ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[Samuels-Development/sd-phone](https://github.com/Samuels-Development/sd-phone)** | **[Samuels-Development/sd-phone](https://github.com/Samuels-Development/sd-phone)** |
 | ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[Samuels-Development/sd-tablet](https://github.com/Samuels-Development/sd-tablet)** | **[Samuels-Development/sd-tablet](https://github.com/Samuels-Development/sd-tablet)** |
 | ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[Samuels-Development/sd-computers](https://github.com/Samuels-Development/sd-computers)** | **[Samuels-Development/sd-computers](https://github.com/Samuels-Development/sd-computers)** |
 | ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[qakard/GTA6-100-save-file-importer](https://github.com/qakard/GTA6-100-save-file-importer)** | **[qakard/GTA6-100-save-file-importer](https://github.com/qakard/GTA6-100-save-file-importer)** |
-| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** | **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** |
-| ![star](https://img.shields.io/badge/star-e3b341?style=flat-square) | ⭐ Starred **[folke/trouble.nvim](https://github.com/folke/trouble.nvim)** | **[folke/trouble.nvim](https://github.com/folke/trouble.nvim)** |
 
 ---
 
@@ -40,4 +40,4 @@ Bio/Links
 
 ---
 
-Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Thursday%2C_December_17th_2026%2C_5%3A11%3A09-58a6ff?style=flat-square)</b>
+Last refresh: <b>![Updated](https://img.shields.io/badge/Updated-Friday%2C_December_18th_2026%2C_4%3A38%3A29-58a6ff?style=flat-square)</b>
